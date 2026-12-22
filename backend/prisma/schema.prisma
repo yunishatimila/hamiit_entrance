@@ -1,0 +1,169 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum Difficulty {
+  EASY
+  MEDIUM
+  HARD
+}
+
+enum AttemptMode {
+  MOCK
+  PRACTICE
+  DAILY_QUIZ
+}
+
+enum ResourceType {
+  NOTES
+  FORMULA_SHEET
+  PAST_PAPER
+  SYLLABUS
+}
+
+enum Role {
+  VIEWER
+  ADMIN
+}
+
+model User {
+  id           String             @id @default(cuid())
+  email        String             @unique
+  name         String
+  passwordHash String
+  role         Role               @default(VIEWER)
+  targetExam   String?
+  streakDays   Int                @default(1)
+  totalXp      Int                @default(0)
+  createdAt    DateTime           @default(now())
+  updatedAt    DateTime           @updatedAt
+  attempts     TestAttempt[]
+  bookmarks    ResourceBookmark[]
+}
+
+model ExamCategory {
+  id              String          @id @default(cuid())
+  slug            String          @unique
+  name            String
+  fullName        String
+  tagline         String
+  description     String
+  accentColor     String
+  totalMarks      Int
+  durationMinutes Int
+  negativeMarking Float           @default(0)
+  displayOrder    Int             @default(0)
+  subjects        Subject[]
+  questions       Question[]
+  mockTests       MockTest[]
+  resources       StudyResource[]
+  attempts        TestAttempt[]
+}
+
+model Subject {
+  id          String          @id @default(cuid())
+  examId      String
+  slug        String
+  name        String
+  description String
+  weightage   Int             @default(20)
+  exam        ExamCategory    @relation(fields: [examId], references: [id], onDelete: Cascade)
+  questions   Question[]
+  resources   StudyResource[]
+
+  @@unique([examId, slug])
+}
+
+model Question {
+  id           String             @id @default(cuid())
+  examId       String
+  subjectId    String
+  difficulty   Difficulty         @default(MEDIUM)
+  prompt       String
+  options      Json
+  correctIndex Int
+  explanation  String
+  year         Int?
+  tags         String[]
+  exam         ExamCategory       @relation(fields: [examId], references: [id], onDelete: Cascade)
+  subject      Subject            @relation(fields: [subjectId], references: [id], onDelete: Cascade)
+  mockTests    MockTestQuestion[]
+}
+
+model MockTest {
+  id              String             @id @default(cuid())
+  examId          String
+  title           String
+  description     String
+  durationMinutes Int
+  totalMarks      Int
+  difficulty      Difficulty         @default(MEDIUM)
+  isFeatured      Boolean            @default(false)
+  createdAt       DateTime           @default(now())
+  exam            ExamCategory       @relation(fields: [examId], references: [id], onDelete: Cascade)
+  questions       MockTestQuestion[]
+  attempts        TestAttempt[]
+}
+
+model MockTestQuestion {
+  id         String   @id @default(cuid())
+  mockTestId String
+  questionId String
+  orderIndex Int
+  mockTest   MockTest @relation(fields: [mockTestId], references: [id], onDelete: Cascade)
+  question   Question @relation(fields: [questionId], references: [id], onDelete: Cascade)
+
+  @@unique([mockTestId, questionId])
+}
+
+model TestAttempt {
+  id               String       @id @default(cuid())
+  userId           String?
+  mockTestId       String?
+  examId           String
+  mode             AttemptMode  @default(MOCK)
+  score            Float
+  totalMarks       Int
+  correctCount     Int
+  wrongCount       Int
+  skippedCount     Int
+  accuracy         Float
+  timeSpentSeconds Int
+  answers          Json
+  completedAt      DateTime     @default(now())
+  user             User?        @relation(fields: [userId], references: [id], onDelete: SetNull)
+  mockTest         MockTest?    @relation(fields: [mockTestId], references: [id], onDelete: SetNull)
+  exam             ExamCategory @relation(fields: [examId], references: [id], onDelete: Cascade)
+}
+
+model StudyResource {
+  id              String             @id @default(cuid())
+  examId          String
+  subjectId       String?
+  title           String
+  summary         String
+  type            ResourceType
+  readMinutes     Int                @default(8)
+  contentMarkdown String
+  isFeatured      Boolean            @default(false)
+  createdAt       DateTime           @default(now())
+  exam            ExamCategory       @relation(fields: [examId], references: [id], onDelete: Cascade)
+  subject         Subject?           @relation(fields: [subjectId], references: [id], onDelete: SetNull)
+  bookmarks       ResourceBookmark[]
+}
+
+model ResourceBookmark {
+  id         String        @id @default(cuid())
+  userId     String
+  resourceId String
+  createdAt  DateTime      @default(now())
+  user       User          @relation(fields: [userId], references: [id], onDelete: Cascade)
+  resource   StudyResource @relation(fields: [resourceId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, resourceId])
+}
