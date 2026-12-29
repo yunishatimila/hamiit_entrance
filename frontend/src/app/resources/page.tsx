@@ -7,6 +7,7 @@ import { getResources } from "@/lib/api";
 import { StudyResourceItem } from "@/lib/types";
 import { CardSkeleton } from "@/components/Skeletons";
 import { QuizletFlashcards } from "@/components/QuizletFlashcards";
+import { MarkdownRenderer } from "@/components/MarkdownRenderer";
 import { getExamBadgeClass } from "@/lib/exam-theme";
 
 const EXAMS = [
@@ -178,32 +179,36 @@ function ResourcesContent() {
 
       {/* Clean Reader Modal */}
       {activeResource && (
-        <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/40 p-4 backdrop-blur-xs">
-          <div className="w-full max-w-2xl rounded-3xl border border-[#e5e7eb] bg-white p-6 sm:p-8 shadow-2xl max-h-[85vh] overflow-y-auto">
+        <div className="fixed inset-0 z-50 flex items-center justify-center bg-[#0F172A]/40 p-4 backdrop-blur-xs">
+          <div className="w-full max-w-2xl rounded-3xl border border-[#E2E8F0] bg-[#FFFFFF] p-6 sm:p-8 shadow-2xl max-h-[85vh] overflow-y-auto">
             <div className="flex items-start justify-between gap-4">
               <div>
-                <span className="rounded-lg bg-[#d3edfb] px-2.5 py-1 text-xs font-semibold text-[#1e8bc4]">
+                <span
+                  className={`inline-flex items-center rounded-lg px-2.5 py-1 text-xs font-semibold ${getExamBadgeClass(
+                    activeResource.exam.slug,
+                  )}`}
+                >
                   {activeResource.exam.name} •{" "}
                   {activeResource.type.replace("_", " ")}
                 </span>
-                <h2 className="mt-3 font-display text-2xl font-bold text-[#111827]">
+                <h2 className="mt-3 font-display text-2xl font-bold text-[#0F172A]">
                   {activeResource.title}
                 </h2>
               </div>
               <button
                 onClick={() => setActiveResource(null)}
-                className="rounded-lg p-2 text-[#6b7280] hover:bg-[#f3f4f6]"
+                className="rounded-lg p-2 text-[#64748B] hover:bg-[#F8FAFC] hover:text-[#0F172A] transition"
               >
                 <X className="h-5 w-5" />
               </button>
             </div>
 
-            <p className="mt-3 text-sm text-[#6b7280]">
+            <p className="mt-3 text-sm text-[#475569]">
               {activeResource.summary}
             </p>
 
-            <div className="mt-6 rounded-2xl border border-[#e5e7eb] bg-[#f9fafb] p-5 whitespace-pre-line text-sm leading-relaxed text-[#111827]">
-              {activeResource.contentMarkdown}
+            <div className="mt-6 rounded-2xl border border-[#E2E8F0] bg-[#F8FAFC] p-5 sm:p-6">
+              <MarkdownRenderer content={activeResource.contentMarkdown} />
             </div>
           </div>
         </div>
