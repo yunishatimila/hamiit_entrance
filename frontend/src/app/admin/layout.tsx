@@ -133,7 +133,7 @@ export default function AdminLayout({
   };
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-[#e0f2fe]/60 via-[#f9fafb] to-[#d1fae5]/40">
+    <div className="min-h-screen bg-[#f9fafb]">
       <div className="mx-auto flex max-w-7xl flex-col gap-6 px-4 py-6 lg:flex-row lg:items-start lg:px-8">
         <div className="lg:sticky lg:top-6 shrink-0">
           <LiquidGlassExpandableSidebar

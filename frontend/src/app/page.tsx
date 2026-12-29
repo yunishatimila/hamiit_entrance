@@ -62,22 +62,22 @@ export default async function HomePage() {
                   href="/mock-tests"
                   className="inline-flex items-center gap-2 rounded-xl border border-[#e5e7eb] bg-white px-6 py-3.5 text-sm font-semibold text-[#111827] hover:border-[#bae6fd] hover:bg-[#f9fafb] transition-all"
                 >
-                  <Timer className="h-4 w-4 text-[#10b981]" />
+                  <Timer className="h-4 w-4 text-[#25a6eb]" />
                   Take a Mock Test
                 </Link>
               </div>
 
               <div className="flex flex-wrap items-center gap-6 pt-3 text-xs font-medium text-[#6b7280]">
                 <span className="inline-flex items-center gap-1.5">
-                  <CheckCircle2 className="h-4 w-4 text-[#10b981]" />
+                  <CheckCircle2 className="h-4 w-4 text-[#25a6eb]" />
                   Negative-marking simulation
                 </span>
                 <span className="inline-flex items-center gap-1.5">
-                  <CheckCircle2 className="h-4 w-4 text-[#10b981]" />
+                  <CheckCircle2 className="h-4 w-4 text-[#25a6eb]" />
                   Instant step-by-step explanations
                 </span>
                 <span className="inline-flex items-center gap-1.5">
-                  <CheckCircle2 className="h-4 w-4 text-[#10b981]" />
+                  <CheckCircle2 className="h-4 w-4 text-[#25a6eb]" />
                   100% Free for students
                 </span>
               </div>
@@ -280,7 +280,7 @@ export default async function HomePage() {
             <div>
               <div className="flex items-center justify-between">
                 <div>
-                  <span className="text-xs font-semibold uppercase tracking-wider text-[#10b981]">
+                  <span className="text-xs font-semibold uppercase tracking-wider text-[#25a6eb]">
                     High-Yield Notes
                   </span>
                   <h2 className="mt-1 font-display text-2xl font-bold text-[#111827]">
@@ -323,7 +323,7 @@ export default async function HomePage() {
                       </p>
                     </div>
                     <div className="flex shrink-0 items-center gap-1 text-xs font-medium text-[#6b7280]">
-                      <BookOpen className="h-4 w-4 text-[#10b981]" />
+                      <BookOpen className="h-4 w-4 text-[#25a6eb]" />
                       {res.readMinutes}m
                     </div>
                   </Link>

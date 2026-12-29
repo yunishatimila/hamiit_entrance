@@ -60,14 +60,14 @@ export default async function ExamDetailPage({
                 <div className="text-[11px] text-[#6b7280]">Full Marks</div>
               </div>
               <div className="rounded-2xl bg-[#f9fafb] border border-[#f3f4f6] p-4 text-center">
-                <Clock className="mx-auto h-5 w-5 text-[#10b981]" />
+                <Clock className="mx-auto h-5 w-5 text-[#25a6eb]" />
                 <div className="mt-1.5 font-display text-lg font-bold text-[#111827]">
                   {exam.durationMinutes}m
                 </div>
                 <div className="text-[11px] text-[#6b7280]">Duration</div>
               </div>
               <div className="rounded-2xl bg-[#f9fafb] border border-[#f3f4f6] p-4 text-center">
-                <FileText className="mx-auto h-5 w-5 text-[#f59e0b]" />
+                <FileText className="mx-auto h-5 w-5 text-[#25a6eb]" />
                 <div className="mt-1.5 font-display text-lg font-bold text-[#111827]">
                   {exam.negativeMarking > 0 ? `-${exam.negativeMarking}` : "0"}
                 </div>
@@ -115,11 +115,11 @@ export default async function ExamDetailPage({
                   <div className="mt-3 flex items-center gap-2">
                     <div className="h-1.5 flex-1 rounded-full bg-[#e5e7eb] overflow-hidden">
                       <div
-                        className="h-full rounded-full bg-[#10b981] transition-all"
+                        className="h-full rounded-full bg-[#25a6eb] transition-all"
                         style={{ width: `${Math.min(100, sub.weightage * 2)}%` }}
                       />
                     </div>
-                    <span className="text-[11px] font-semibold text-[#10b981]">
+                    <span className="text-[11px] font-semibold text-[#1e8bc4]">
                       Practice →
                     </span>
                   </div>

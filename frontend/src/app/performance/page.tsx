@@ -81,21 +81,21 @@ export default function PerformancePage() {
               href="/mock-tests"
               className="flex items-center gap-2 rounded-xl border border-[#e5e7eb] bg-[#f9fafb] px-3.5 py-2.5 text-xs font-semibold text-[#111827] hover:border-[#bae6fd] hover:bg-white transition"
             >
-              <Timer className="h-4 w-4 text-[#6366f1]" />
+              <Timer className="h-4 w-4 text-[#25a6eb]" />
               Mock Test
             </Link>
             <Link
               href="/focus"
               className="flex items-center gap-2 rounded-xl border border-[#e5e7eb] bg-[#f9fafb] px-3.5 py-2.5 text-xs font-semibold text-[#111827] hover:border-[#bae6fd] hover:bg-white transition"
             >
-              <Trees className="h-4 w-4 text-[#10b981]" />
+              <Trees className="h-4 w-4 text-[#25a6eb]" />
               Focus Tree
             </Link>
             <Link
               href="/resources"
               className="flex items-center gap-2 rounded-xl border border-[#e5e7eb] bg-[#f9fafb] px-3.5 py-2.5 text-xs font-semibold text-[#111827] hover:border-[#bae6fd] hover:bg-white transition"
             >
-              <BookOpen className="h-4 w-4 text-[#f59e0b]" />
+              <BookOpen className="h-4 w-4 text-[#25a6eb]" />
               Flashcards
             </Link>
           </div>
@@ -155,7 +155,7 @@ export default function PerformancePage() {
         <div className="rounded-2xl border border-[#e5e7eb] bg-white p-5">
           <div className="flex items-center justify-between text-xs font-medium text-[#6b7280]">
             <span>Average Accuracy</span>
-            <TrendingUp className="h-4 w-4 text-[#10b981]" />
+            <TrendingUp className="h-4 w-4 text-[#25a6eb]" />
           </div>
           <div className="mt-2 font-display text-3xl font-bold text-[#111827]">
             {data.summary.avgAccuracy}%
@@ -173,7 +173,7 @@ export default function PerformancePage() {
         <div className="rounded-2xl border border-[#e5e7eb] bg-white p-5">
           <div className="flex items-center justify-between text-xs font-medium text-[#6b7280]">
             <span>Questions Solved</span>
-            <Award className="h-4 w-4 text-[#6366f1]" />
+            <Award className="h-4 w-4 text-[#25a6eb]" />
           </div>
           <div className="mt-2 font-display text-3xl font-bold text-[#111827]">
             {data.summary.totalQuestionsSolved}
@@ -182,7 +182,7 @@ export default function PerformancePage() {
         <div className="rounded-2xl border border-[#e5e7eb] bg-white p-5">
           <div className="flex items-center justify-between text-xs font-medium text-[#6b7280]">
             <span>Focused Study</span>
-            <Clock className="h-4 w-4 text-[#f59e0b]" />
+            <Clock className="h-4 w-4 text-[#25a6eb]" />
           </div>
           <div className="mt-2 font-display text-3xl font-bold text-[#111827]">
             {data.summary.totalTimeMinutes}m
