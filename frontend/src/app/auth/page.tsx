@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { useRouter } from "next/navigation";
-import { GraduationCap, Sparkles } from "lucide-react";
+import { Sparkles } from "lucide-react";
 import { loginStudent, registerStudent } from "@/lib/api";
 import { useAuth } from "@/context/AuthContext";
 
@@ -93,9 +93,11 @@ export default function AuthPage() {
     <div className="mx-auto flex max-w-md flex-col justify-center px-4 py-16 sm:px-6">
       <div className="rounded-3xl border border-[#e5e7eb] bg-white p-8 shadow-sm">
         <div className="flex flex-col items-center text-center">
-          <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-[#25a6eb] text-white">
-            <GraduationCap className="h-6 w-6" />
-          </div>
+          <img
+            src="/hamiit-logo.png"
+            alt="HamiIT Logo"
+            className="h-12 w-12 rounded-2xl object-contain"
+          />
           <h1 className="mt-4 font-display text-2xl font-bold text-[#111827]">
             {mode === "login" ? "Welcome back" : "Create your study account"}
           </h1>

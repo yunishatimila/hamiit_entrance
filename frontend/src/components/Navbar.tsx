@@ -12,7 +12,6 @@ import {
   Cpu,
   FileText,
   Flame,
-  GraduationCap,
   HeartPulse,
   HelpCircle,
   Layers,
@@ -150,9 +149,11 @@ export function Navbar() {
           href="/"
           className="flex items-center gap-2.5 group focus:outline-none"
         >
-          <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-[#2B95F6] text-white shadow-sm transition-transform duration-200 group-hover:scale-105 group-hover:bg-[#1D72E8]">
-            <GraduationCap className="h-5 w-5" />
-          </div>
+          <img
+            src="/hamiit-logo.png"
+            alt="HamiIT Logo"
+            className="h-9 w-9 rounded-xl object-contain transition-transform duration-200 group-hover:scale-105"
+          />
           <div className="flex flex-col leading-none">
             <span className="font-display text-lg font-bold tracking-tight text-[#0F172A]">
               Hami<span className="text-[#2B95F6]">IT</span>

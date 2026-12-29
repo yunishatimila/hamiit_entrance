@@ -2,7 +2,6 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { GraduationCap } from "lucide-react";
 
 export function Footer() {
   const pathname = usePathname();
@@ -16,9 +15,11 @@ export function Footer() {
         <div className="grid grid-cols-1 gap-8 md:grid-cols-4">
           <div className="md:col-span-2">
             <div className="flex items-center gap-2.5">
-              <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-[#2B95F6] text-white">
-                <GraduationCap className="h-5 w-5" />
-              </div>
+              <img
+                src="/hamiit-logo.png"
+                alt="HamiIT Logo"
+                className="h-9 w-9 rounded-xl object-contain"
+              />
               <div>
                 <span className="font-display text-lg font-bold text-[#0F172A]">
                   Hami<span className="text-[#2B95F6]">IT</span> Entrance

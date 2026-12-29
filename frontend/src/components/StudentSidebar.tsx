@@ -125,7 +125,13 @@ export function StudentSidebar({
       activeId={activeId}
       brand="HamiIT Prep"
       brandDetail="Entrance Programs"
-      brandIcon={<GraduationCap className="text-[#25a6eb]" />}
+      brandIcon={
+        <img
+          src="/hamiit-logo.png"
+          alt="HamiIT"
+          className="h-6 w-6 rounded-md object-contain"
+        />
+      }
       accent="#25a6eb"
       theme="light"
       glass={{ blur: 10, opacity: 0.72, edge: 0.85, distortion: 14 }}
