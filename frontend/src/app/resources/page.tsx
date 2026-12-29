@@ -51,8 +51,8 @@ function ResourcesContent() {
     <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
       <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
         <div>
-          <div className="inline-flex items-center gap-1.5 rounded-full bg-[#d1fae5] px-3 py-1 text-xs font-semibold text-[#065f46]">
-            <BookOpen className="h-3.5 w-3.5 text-[#10b981]" />
+          <div className="inline-flex items-center gap-1.5 rounded-full bg-[#d3edfb]/70 px-3 py-1 text-xs font-semibold text-[#1e8bc4]">
+            <BookOpen className="h-3.5 w-3.5 text-[#25a6eb]" />
             Curated Study Material
           </div>
           <h1 className="mt-3 font-display text-3xl font-bold text-[#111827] sm:text-4xl">
@@ -143,13 +143,7 @@ function ResourcesContent() {
             >
               <div>
                 <div className="flex items-center justify-between gap-2">
-                  <span
-                    className="rounded-lg px-2.5 py-1 text-xs font-bold"
-                    style={{
-                      backgroundColor: `${res.exam.accentColor}15`,
-                      color: res.exam.accentColor,
-                    }}
-                  >
+                  <span className="rounded-lg bg-[#d3edfb]/70 px-2.5 py-1 text-xs font-bold text-[#1e8bc4]">
                     {res.exam.name}
                   </span>
                   <span className="rounded-lg bg-[#f3f4f6] px-2.5 py-1 text-[11px] font-medium text-[#4b5563]">

@@ -35,13 +35,7 @@ export default async function ExamDetailPage({
         <div className="mt-4 rounded-3xl border border-[#e5e7eb] bg-white p-6 sm:p-8 shadow-2xs">
           <div className="flex flex-col justify-between gap-6 lg:flex-row lg:items-center">
             <div className="space-y-3 max-w-2xl">
-              <span
-                className="inline-flex items-center rounded-xl px-3 py-1 text-xs font-bold"
-                style={{
-                  backgroundColor: `${exam.accentColor}15`,
-                  color: exam.accentColor,
-                }}
-              >
+              <span className="inline-flex items-center rounded-xl bg-[#d3edfb]/70 px-3 py-1 text-xs font-bold text-[#1e8bc4]">
                 {exam.name} Track
               </span>
               <h1 className="font-display text-2xl font-bold text-[#111827] sm:text-3xl">

@@ -102,13 +102,13 @@ export default function PerformancePage() {
 
         {/* Duolingo-style Streak & XP Level Strip */}
         <div className="mt-6 pt-6 border-t border-[#f3f4f6] grid grid-cols-1 gap-4 md:grid-cols-2">
-          <div className="flex items-center justify-between gap-4 rounded-2xl bg-[#d1fae5]/45 border border-[#a7f3d0] p-4">
+          <div className="flex items-center justify-between gap-4 rounded-2xl bg-[#f9fafb] border border-[#e5e7eb] p-4">
             <div>
-              <div className="flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#065f46]">
-                <Flame className="h-4 w-4 text-[#10b981]" />
+              <div className="flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#1e8bc4]">
+                <Flame className="h-4 w-4 text-[#25a6eb]" />
                 {displayUser.streakDays} Day Study Streak
               </div>
-              <p className="mt-1 text-xs text-[#047857]">
+              <p className="mt-1 text-xs text-[#6b7280]">
                 Keep practicing daily to protect your streak!
               </p>
             </div>
@@ -120,7 +120,7 @@ export default function PerformancePage() {
                     key={`${day}-${i}`}
                     className={`flex h-7 w-7 items-center justify-center rounded-full text-[11px] font-bold ${
                       active
-                        ? "bg-[#10b981] text-white shadow-2xs"
+                        ? "bg-[#25a6eb] text-white shadow-2xs"
                         : "bg-white text-[#9ca3af] border border-[#e5e7eb]"
                     }`}
                   >
@@ -141,7 +141,7 @@ export default function PerformancePage() {
             </div>
             <div className="mt-2.5 h-2.5 w-full rounded-full bg-white overflow-hidden border border-[#bae6fd]">
               <div
-                className="h-full rounded-full bg-gradient-to-r from-[#25a6eb] to-[#10b981] transition-all duration-500"
+                className="h-full rounded-full bg-[#25a6eb] transition-all duration-500"
                 style={{ width: `${levelPct}%` }}
               />
             </div>
@@ -211,10 +211,9 @@ export default function PerformancePage() {
                 </div>
                 <div className="h-2.5 w-full rounded-full bg-[#f3f4f6] overflow-hidden">
                   <div
-                    className="h-full rounded-full transition-all duration-500"
+                    className="h-full rounded-full bg-[#25a6eb] transition-all duration-500"
                     style={{
                       width: `${item.averageAccuracy}%`,
-                      backgroundColor: item.accentColor,
                     }}
                   />
                 </div>
@@ -244,13 +243,7 @@ export default function PerformancePage() {
               >
                 <div>
                   <div className="flex items-center gap-2">
-                    <span
-                      className="rounded-md px-2 py-0.5 text-[11px] font-bold"
-                      style={{
-                        backgroundColor: `${att.exam.accentColor}15`,
-                        color: att.exam.accentColor,
-                      }}
-                    >
+                    <span className="rounded-md bg-[#d3edfb]/70 px-2 py-0.5 text-[11px] font-bold text-[#1e8bc4]">
                       {att.exam.name}
                     </span>
                     <span className="text-xs text-[#6b7280]">{att.mode}</span>

@@ -51,13 +51,7 @@ export default async function ExamPracticePage({
       <div className="rounded-3xl border border-[#e5e7eb] bg-white p-6 sm:p-7 shadow-2xs">
         <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
           <div>
-            <span
-              className="inline-flex items-center gap-1.5 rounded-xl px-3 py-1 text-xs font-bold"
-              style={{
-                backgroundColor: `${exam.accentColor}15`,
-                color: exam.accentColor,
-              }}
-            >
+            <span className="inline-flex items-center gap-1.5 rounded-xl bg-[#d3edfb]/70 px-3 py-1 text-xs font-bold text-[#1e8bc4]">
               <HelpCircle className="h-3.5 w-3.5" />
               {exam.name} MCQs &amp; Quick Practice
             </span>

@@ -210,13 +210,7 @@ export default function AdminResourcesPage() {
             >
               <div className="space-y-1">
                 <div className="flex items-center gap-2 text-xs">
-                  <span
-                    className="rounded-md px-2 py-0.5 font-bold"
-                    style={{
-                      backgroundColor: `${res.exam.accentColor}15`,
-                      color: res.exam.accentColor,
-                    }}
-                  >
+                  <span className="rounded-md bg-[#d3edfb]/70 px-2 py-0.5 font-bold text-[#1e8bc4]">
                     {res.exam.name}
                   </span>
                   <span className="text-[#6b7280]">

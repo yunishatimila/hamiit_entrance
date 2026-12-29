@@ -192,13 +192,7 @@ export default function AdminOverviewPage() {
               >
                 <div>
                   <div className="flex items-center gap-2">
-                    <span
-                      className="rounded-md px-2 py-0.5 text-[11px] font-bold"
-                      style={{
-                        backgroundColor: `${att.exam.accentColor}15`,
-                        color: att.exam.accentColor,
-                      }}
-                    >
+                    <span className="rounded-md bg-[#d3edfb]/70 px-2 py-0.5 text-[11px] font-bold text-[#1e8bc4]">
                       {att.exam.name}
                     </span>
                     <span className="text-xs font-semibold text-[#111827]">

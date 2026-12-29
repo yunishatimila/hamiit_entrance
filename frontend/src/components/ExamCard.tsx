@@ -10,13 +10,7 @@ export function ExamCard({ exam }: { exam: ExamCategory }) {
     >
       <div>
         <div className="flex items-center justify-between gap-3">
-          <span
-            className="inline-flex items-center rounded-xl px-3 py-1.5 text-sm font-bold tracking-tight"
-            style={{
-              backgroundColor: `${exam.accentColor}15`,
-              color: exam.accentColor,
-            }}
-          >
+          <span className="inline-flex items-center rounded-xl bg-[#d3edfb]/70 px-3 py-1.5 text-sm font-bold tracking-tight text-[#1e8bc4]">
             {exam.name}
           </span>
           <span className="rounded-full bg-[#f3f4f6] px-2.5 py-1 text-xs font-medium text-[#4b5563]">

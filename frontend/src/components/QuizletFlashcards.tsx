@@ -110,13 +110,7 @@ export function QuizletFlashcards({ examFilter }: { examFilter?: string }) {
           {/* Front */}
           <div className="absolute inset-0 flex flex-col justify-between rounded-3xl border border-[#e5e7eb] bg-white p-8 shadow-[0_14px_34px_-16px_rgba(37,166,235,0.22)] backface-hidden">
             <div className="flex items-center justify-between">
-              <span
-                className="rounded-full px-3 py-1 text-xs font-bold"
-                style={{
-                  backgroundColor: `${current.accentColor}15`,
-                  color: current.accentColor,
-                }}
-              >
+              <span className="rounded-full bg-[#d3edfb]/70 px-3 py-1 text-xs font-bold text-[#1e8bc4]">
                 {current.exam}
               </span>
               <span className="inline-flex items-center gap-1 text-xs text-[#9ca3af]">
@@ -132,7 +126,7 @@ export function QuizletFlashcards({ examFilter }: { examFilter?: string }) {
           </div>
 
           {/* Back */}
-          <div className="absolute inset-0 flex flex-col justify-between rounded-3xl border border-[#bae6fd] bg-gradient-to-br from-[#d3edfb]/40 via-white to-[#d1fae5]/30 p-8 shadow-[0_14px_34px_-16px_rgba(16,185,129,0.22)] backface-hidden rotate-y-180">
+          <div className="absolute inset-0 flex flex-col justify-between rounded-3xl border border-[#bae6fd] bg-gradient-to-br from-[#d3edfb]/40 via-white to-[#f9fafb] p-8 shadow-[0_14px_34px_-16px_rgba(37,166,235,0.22)] backface-hidden rotate-y-180">
             <div className="flex items-center justify-between">
               <span className="rounded-full bg-[#d1fae5] px-3 py-1 text-xs font-bold text-[#065f46]">
                 Answer &amp; Insight

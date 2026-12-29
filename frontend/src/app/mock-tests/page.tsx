@@ -66,13 +66,7 @@ export default async function MockTestsPage({
           >
             <div>
               <div className="flex items-center justify-between">
-                <span
-                  className="rounded-xl px-3 py-1 text-xs font-bold"
-                  style={{
-                    backgroundColor: `${mt.exam.accentColor}15`,
-                    color: mt.exam.accentColor,
-                  }}
-                >
+                <span className="rounded-xl bg-[#d3edfb]/70 px-3 py-1 text-xs font-bold text-[#1e8bc4]">
                   {mt.exam.name}
                 </span>
                 <span className="rounded-full bg-[#f3f4f6] px-2.5 py-1 text-[11px] font-semibold text-[#4b5563]">

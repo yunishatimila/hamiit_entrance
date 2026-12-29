@@ -120,7 +120,7 @@ export default async function HomePage() {
             href="/focus"
             className="group flex items-center gap-4 rounded-2xl border border-[#e5e7eb] bg-white p-5 transition hover:-translate-y-0.5 hover:border-[#bae6fd] hover:shadow-sm"
           >
-            <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[#d1fae5] text-[#10b981]">
+            <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[#d3edfb]/70 text-[#25a6eb]">
               <Trees className="h-5 w-5" />
             </div>
             <div>
@@ -154,7 +154,7 @@ export default async function HomePage() {
             href="/performance"
             className="group flex items-center gap-4 rounded-2xl border border-[#e5e7eb] bg-white p-5 transition hover:-translate-y-0.5 hover:border-[#bae6fd] hover:shadow-sm"
           >
-            <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[#fef3c7] text-[#d97706]">
+            <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[#d3edfb]/70 text-[#25a6eb]">
               <BarChart3 className="h-5 w-5" />
             </div>
             <div>
@@ -201,13 +201,7 @@ export default async function HomePage() {
                   >
                     <div className="space-y-1">
                       <div className="flex items-center gap-2">
-                        <span
-                          className="rounded-lg px-2.5 py-0.5 text-xs font-bold"
-                          style={{
-                            backgroundColor: `${mt.exam.accentColor}15`,
-                            color: mt.exam.accentColor,
-                          }}
-                        >
+                        <span className="rounded-lg bg-[#d3edfb]/70 px-2.5 py-0.5 text-xs font-bold text-[#1e8bc4]">
                           {mt.exam.name}
                         </span>
                         <span className="text-xs text-[#6b7280]">

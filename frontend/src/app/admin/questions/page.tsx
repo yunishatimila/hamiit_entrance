@@ -274,13 +274,7 @@ export default function AdminQuestionsPage() {
             >
               <div className="space-y-1.5">
                 <div className="flex items-center gap-2 text-xs">
-                  <span
-                    className="rounded-md px-2 py-0.5 font-bold"
-                    style={{
-                      backgroundColor: `${q.exam.accentColor}15`,
-                      color: q.exam.accentColor,
-                    }}
-                  >
+                  <span className="rounded-md bg-[#d3edfb]/70 px-2 py-0.5 font-bold text-[#1e8bc4]">
                     {q.exam.name}
                   </span>
                   <span className="font-medium text-[#4b5563]">
