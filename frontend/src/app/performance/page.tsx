@@ -14,6 +14,7 @@ import {
   Trees,
   TrendingUp,
 } from "lucide-react";
+import { getExamBadgeClass, getExamBarColor } from "@/lib/exam-theme";
 import { getPerformanceOverview } from "@/lib/api";
 import { PerformanceOverview } from "@/lib/types";
 import { useAuth } from "@/context/AuthContext";
@@ -211,9 +212,10 @@ export default function PerformancePage() {
                 </div>
                 <div className="h-2.5 w-full rounded-full bg-[#f3f4f6] overflow-hidden">
                   <div
-                    className="h-full rounded-full bg-[#25a6eb] transition-all duration-500"
+                    className="h-full rounded-full transition-all duration-500"
                     style={{
                       width: `${item.averageAccuracy}%`,
+                      backgroundColor: getExamBarColor(item.slug),
                     }}
                   />
                 </div>
@@ -243,7 +245,11 @@ export default function PerformancePage() {
               >
                 <div>
                   <div className="flex items-center gap-2">
-                    <span className="rounded-md bg-[#d3edfb]/70 px-2 py-0.5 text-[11px] font-bold text-[#1e8bc4]">
+                    <span
+                      className={`rounded-md px-2 py-0.5 text-[11px] font-bold ${getExamBadgeClass(
+                        att.exam.slug,
+                      )}`}
+                    >
                       {att.exam.name}
                     </span>
                     <span className="text-xs text-[#6b7280]">{att.mode}</span>

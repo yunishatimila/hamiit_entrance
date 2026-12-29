@@ -7,6 +7,7 @@ import { getResources } from "@/lib/api";
 import { StudyResourceItem } from "@/lib/types";
 import { CardSkeleton } from "@/components/Skeletons";
 import { QuizletFlashcards } from "@/components/QuizletFlashcards";
+import { getExamBadgeClass } from "@/lib/exam-theme";
 
 const EXAMS = [
   { slug: "", label: "All" },
@@ -143,7 +144,11 @@ function ResourcesContent() {
             >
               <div>
                 <div className="flex items-center justify-between gap-2">
-                  <span className="rounded-lg bg-[#d3edfb]/70 px-2.5 py-1 text-xs font-bold text-[#1e8bc4]">
+                  <span
+                    className={`rounded-lg px-2.5 py-1 text-xs font-bold ${getExamBadgeClass(
+                      res.exam.slug,
+                    )}`}
+                  >
                     {res.exam.name}
                   </span>
                   <span className="rounded-lg bg-[#f3f4f6] px-2.5 py-1 text-[11px] font-medium text-[#4b5563]">

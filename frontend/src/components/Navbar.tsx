@@ -337,10 +337,10 @@ export function Navbar() {
                 Sign in
               </Link>
               <Link
-                href="/mock-tests"
+                href="/exams"
                 className="rounded-xl bg-[#25a6eb] px-4 py-2 text-sm font-semibold text-white shadow-sm hover:bg-[#1e8bc4] active:scale-[0.98] transition-all"
               >
-                Start Free Mock
+                Get Started
               </Link>
             </div>
           )}

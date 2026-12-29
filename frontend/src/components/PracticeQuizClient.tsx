@@ -3,6 +3,11 @@
 import { useState } from "react";
 import { CheckCircle2, XCircle, RotateCcw, BookOpen } from "lucide-react";
 import { QuestionItem, SubjectItem } from "@/lib/types";
+import { MathText } from "@/components/MathText";
+import {
+  formatDifficultyLabel,
+  getDifficultyBadgeClass,
+} from "@/lib/exam-theme";
 
 export function PracticeQuizClient({
   questions,
@@ -103,14 +108,18 @@ export function PracticeQuizClient({
                         Past {q.year}
                       </span>
                     )}
-                    <span className="rounded-md bg-white px-2 py-0.5 text-[11px] font-medium text-[#6b7280] border border-[#e5e7eb]">
-                      {q.difficulty}
+                    <span
+                      className={`rounded-full px-2.5 py-0.5 text-[11px] font-semibold ${getDifficultyBadgeClass(
+                        q.difficulty,
+                      )}`}
+                    >
+                      {formatDifficultyLabel(q.difficulty)}
                     </span>
                   </div>
                 </div>
 
                 <p className="mt-3 text-sm sm:text-base font-semibold text-[#111827]">
-                  {q.prompt}
+                  <MathText text={q.prompt} />
                 </p>
 
                 <div className="mt-4 grid grid-cols-1 gap-2.5 sm:grid-cols-2">

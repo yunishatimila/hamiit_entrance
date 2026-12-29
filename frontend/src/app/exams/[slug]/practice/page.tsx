@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { ArrowLeft, HelpCircle, ListChecks, Timer } from "lucide-react";
 import { getExamBySlug, getPracticeQuestions } from "@/lib/api";
 import { PracticeQuizClient } from "@/components/PracticeQuizClient";
+import { getExamBadgeClass } from "@/lib/exam-theme";
 
 export default async function ExamPracticePage({
   params,
@@ -51,7 +52,11 @@ export default async function ExamPracticePage({
       <div className="rounded-3xl border border-[#e5e7eb] bg-white p-6 sm:p-7 shadow-2xs">
         <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
           <div>
-            <span className="inline-flex items-center gap-1.5 rounded-xl bg-[#d3edfb]/70 px-3 py-1 text-xs font-bold text-[#1e8bc4]">
+            <span
+              className={`inline-flex items-center gap-1.5 rounded-xl px-3 py-1 text-xs font-bold ${getExamBadgeClass(
+                exam.slug,
+              )}`}
+            >
               <HelpCircle className="h-3.5 w-3.5" />
               {exam.name} MCQs &amp; Quick Practice
             </span>

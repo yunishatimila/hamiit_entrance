@@ -14,6 +14,11 @@ import {
 import { getExams, getMockTests, getResources } from "@/lib/api";
 import { ExamCard } from "@/components/ExamCard";
 import { HeroSampleQuiz } from "@/components/HeroSampleQuiz";
+import {
+  formatDifficultyLabel,
+  getDifficultyBadgeClass,
+  getExamBadgeClass,
+} from "@/lib/exam-theme";
 
 export default async function HomePage() {
   const [exams, mockTests, resources] = await Promise.all([
@@ -25,16 +30,16 @@ export default async function HomePage() {
   return (
     <div className="flex flex-col">
       {/* Hero Section */}
-      <section className="relative overflow-hidden border-b border-[#e5e7eb] bg-gradient-to-b from-[#d3edfb]/45 via-white to-[#f9fafb]">
-        <div className="mx-auto max-w-7xl px-4 py-16 sm:px-6 sm:py-22 lg:px-8">
-          <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-12">
-            <div className="lg:col-span-7 space-y-6">
+      <section className="relative overflow-hidden border-b border-[#e5e7eb] bg-gradient-to-b from-[#d3edfb]/40 via-white to-[#f9fafb]">
+        <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 sm:py-16 lg:px-8 lg:py-20">
+          <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-12">
+            <div className="lg:col-span-7 space-y-5">
               <div className="inline-flex items-center gap-2 rounded-full border border-[#bae6fd] bg-white px-3.5 py-1.5 text-xs font-semibold text-[#1e8bc4] shadow-2xs">
                 <Sparkles className="h-3.5 w-3.5 text-[#25a6eb]" />
                 <span>CEE • IOE • IOST • CMAT • Nursing</span>
               </div>
 
-              <h1 className="font-display text-4xl font-bold tracking-tight text-[#111827] sm:text-5xl lg:text-[3.25rem] lg:leading-[1.12]">
+              <h1 className="font-display text-3xl font-bold tracking-tight text-[#111827] sm:text-4xl lg:text-[2.65rem] xl:text-[2.85rem] lg:leading-[1.14]">
                 Study calm, practice smart,{" "}
                 <span className="text-[#25a6eb]">crack your entrance.</span>
               </h1>
@@ -112,6 +117,39 @@ export default async function HomePage() {
           {exams.map((exam) => (
             <ExamCard key={exam.id} exam={exam} />
           ))}
+
+          {/* 6th Balanced Card */}
+          <Link
+            href="/mock-tests"
+            className="group relative flex flex-col justify-between rounded-2xl border border-dashed border-[#bae6fd] bg-[#f8fbff] p-6 text-left transition-all duration-200 hover:-translate-y-1 hover:border-[#25a6eb] hover:bg-white hover:shadow-[0_12px_28px_-8px_rgba(37,166,235,0.14)]"
+          >
+            <div>
+              <div className="flex items-center justify-between gap-3">
+                <span className="inline-flex items-center gap-1.5 rounded-xl border border-[#bae6fd] bg-white px-3 py-1 text-xs font-bold text-[#1e8bc4]">
+                  <Timer className="h-3.5 w-3.5 text-[#25a6eb]" />
+                  All Tracks
+                </span>
+                <span className="rounded-full bg-[#e5e7eb]/70 px-2.5 py-1 text-xs font-medium text-[#4b5563]">
+                  Mixed Mode
+                </span>
+              </div>
+
+              <h3 className="mt-4 font-display text-lg font-semibold text-[#111827] group-hover:text-[#25a6eb] transition-colors">
+                Compare Exams &amp; Custom Mocks
+              </h3>
+              <p className="mt-1.5 text-sm leading-relaxed text-[#6b7280]">
+                Not sure where to start? Browse full-length timed mock tests across all 5 entrance tracks.
+              </p>
+            </div>
+
+            <div className="mt-6 pt-4 border-t border-[#e5e7eb]/70 flex items-center justify-between text-xs text-[#6b7280]">
+              <span>Timed simulation &amp; instant analytics</span>
+              <span className="inline-flex items-center gap-1 font-semibold text-[#25a6eb] group-hover:translate-x-0.5 transition-transform">
+                Browse Mocks
+                <ArrowRight className="h-3.5 w-3.5" />
+              </span>
+            </div>
+          </Link>
         </div>
 
         {/* Modular Study Tools Strip */}
@@ -201,11 +239,19 @@ export default async function HomePage() {
                   >
                     <div className="space-y-1">
                       <div className="flex items-center gap-2">
-                        <span className="rounded-lg bg-[#d3edfb]/70 px-2.5 py-0.5 text-xs font-bold text-[#1e8bc4]">
+                        <span
+                          className={`rounded-lg px-2.5 py-0.5 text-xs font-bold ${getExamBadgeClass(
+                            mt.exam.slug,
+                          )}`}
+                        >
                           {mt.exam.name}
                         </span>
-                        <span className="text-xs text-[#6b7280]">
-                          {mt.difficulty}
+                        <span
+                          className={`rounded-full px-2 py-0.5 text-[11px] font-semibold ${getDifficultyBadgeClass(
+                            mt.difficulty,
+                          )}`}
+                        >
+                          {formatDifficultyLabel(mt.difficulty)}
                         </span>
                       </div>
                       <h3 className="font-display text-base font-semibold text-[#111827] group-hover:text-[#25a6eb] transition-colors">
@@ -258,7 +304,11 @@ export default async function HomePage() {
                   >
                     <div className="space-y-1.5">
                       <div className="flex items-center gap-2">
-                        <span className="rounded-lg bg-[#d3edfb] px-2.5 py-0.5 text-xs font-semibold text-[#1e8bc4]">
+                        <span
+                          className={`rounded-lg px-2.5 py-0.5 text-xs font-semibold ${getExamBadgeClass(
+                            res.exam.slug,
+                          )}`}
+                        >
                           {res.exam.name}
                         </span>
                         <span className="rounded-lg bg-[#e5e7eb]/70 px-2 py-0.5 text-[11px] font-medium text-[#4b5563]">

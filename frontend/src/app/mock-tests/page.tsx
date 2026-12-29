@@ -1,6 +1,11 @@
 import Link from "next/link";
 import { Clock, Play, Target, Timer } from "lucide-react";
 import { getExams, getMockTests } from "@/lib/api";
+import {
+  formatDifficultyLabel,
+  getDifficultyBadgeClass,
+  getExamBadgeClass,
+} from "@/lib/exam-theme";
 
 export default async function MockTestsPage({
   searchParams,
@@ -65,12 +70,20 @@ export default async function MockTestsPage({
             className="flex flex-col justify-between rounded-2xl border border-[#e5e7eb] bg-white p-6 shadow-2xs transition-all hover:-translate-y-1 hover:border-[#bae6fd] hover:shadow-md"
           >
             <div>
-              <div className="flex items-center justify-between">
-                <span className="rounded-xl bg-[#d3edfb]/70 px-3 py-1 text-xs font-bold text-[#1e8bc4]">
+              <div className="flex items-center justify-between gap-2">
+                <span
+                  className={`rounded-xl px-3 py-1 text-xs font-bold ${getExamBadgeClass(
+                    mt.exam.slug,
+                  )}`}
+                >
                   {mt.exam.name}
                 </span>
-                <span className="rounded-full bg-[#f3f4f6] px-2.5 py-1 text-[11px] font-semibold text-[#4b5563]">
-                  {mt.difficulty}
+                <span
+                  className={`rounded-full px-2.5 py-0.5 text-[11px] font-semibold ${getDifficultyBadgeClass(
+                    mt.difficulty,
+                  )}`}
+                >
+                  {formatDifficultyLabel(mt.difficulty)}
                 </span>
               </div>
 
