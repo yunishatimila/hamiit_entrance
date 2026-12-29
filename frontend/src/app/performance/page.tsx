@@ -36,7 +36,7 @@ export default function PerformancePage() {
 
   if (loading || !data) {
     return (
-      <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8 grid grid-cols-1 gap-6 md:grid-cols-3">
+      <div className="mx-auto w-[90%] max-w-[1440px] py-12  grid grid-cols-1 gap-6 md:grid-cols-3">
         <CardSkeleton />
         <CardSkeleton />
         <CardSkeleton />
@@ -51,7 +51,7 @@ export default function PerformancePage() {
   const activeStreakDays = Math.min(7, Math.max(1, displayUser.streakDays));
 
   return (
-    <div className="mx-auto max-w-7xl px-4 py-10 sm:px-6 lg:px-8 space-y-8">
+    <div className="mx-auto w-[90%] max-w-[1440px] py-10  space-y-8">
       {/* Notion-style Workspace Header */}
       <div className="rounded-3xl border border-[#e5e7eb] bg-white p-6 sm:p-8 shadow-2xs animate-reveal">
         <div className="flex flex-col justify-between gap-6 lg:flex-row lg:items-center">

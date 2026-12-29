@@ -28,21 +28,21 @@ export default async function HomePage() {
   return (
     <div className="flex flex-col">
       {/* Hero Section */}
-      <section className="relative overflow-hidden border-b border-[#e5e7eb] bg-gradient-to-b from-[#d3edfb]/40 via-white to-[#f9fafb]">
-        <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 sm:py-16 lg:px-8 lg:py-20">
-          <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-12">
+      <section className="relative overflow-hidden border-b border-[#E2E8F0] bg-gradient-to-b from-[#CFE9FC]/35 via-[#FFFFFF] to-[#F8FAFC]">
+        <div className="mx-auto w-[90%] max-w-[1440px] py-14 sm:py-18 lg:py-22">
+          <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-12">
             <div className="lg:col-span-7 space-y-5">
-              <div className="inline-flex items-center gap-2 rounded-full border border-[#bae6fd] bg-white px-3.5 py-1.5 text-xs font-semibold text-[#1e8bc4] shadow-2xs">
-                <Sparkles className="h-3.5 w-3.5 text-[#25a6eb]" />
+              <div className="inline-flex items-center gap-2 rounded-full border border-[#1FC2A8]/25 bg-[#E8F8F5] px-3.5 py-1.5 text-xs font-semibold text-[#157F71]">
+                <Sparkles className="h-3.5 w-3.5 text-[#1FC2A8]" />
                 <span>CEE • IOE • IOST • CMAT • Nursing</span>
               </div>
 
-              <h1 className="font-display text-3xl font-bold tracking-tight text-[#111827] sm:text-4xl lg:text-[2.65rem] xl:text-[2.85rem] lg:leading-[1.14]">
+              <h1 className="font-display text-3xl font-bold tracking-tight text-[#0F172A] sm:text-4xl lg:text-[2.65rem] xl:text-[2.85rem] lg:leading-[1.14]">
                 Study calm, practice smart,{" "}
-                <span className="text-[#25a6eb]">crack your entrance.</span>
+                <span className="text-[#2B95F6]">crack your entrance.</span>
               </h1>
 
-              <p className="max-w-xl text-base leading-relaxed text-[#4b5563] sm:text-lg">
+              <p className="max-w-xl text-base leading-relaxed text-[#475569] sm:text-lg">
                 HamiIT Entrance brings Nepal&apos;s top entrance exams into one
                 clean, distraction-free workspace. Solve real pattern MCQs,
                 take timed mock tests, and track your accuracy every day.
@@ -51,31 +51,31 @@ export default async function HomePage() {
               <div className="flex flex-wrap items-center gap-3.5 pt-1">
                 <Link
                   href="/exams"
-                  className="inline-flex items-center gap-2 rounded-xl bg-[#25a6eb] px-6 py-3.5 text-sm font-semibold text-white shadow-sm hover:bg-[#1e8bc4] active:scale-[0.98] transition-all"
+                  className="inline-flex items-center gap-2 rounded-xl bg-[#2B95F6] px-6 py-3.5 text-sm font-semibold text-white shadow-sm hover:bg-[#1D72E8] active:scale-[0.98] transition-all"
                 >
                   Choose Your Exam
                   <ArrowRight className="h-4 w-4" />
                 </Link>
                 <Link
                   href="/mock-tests"
-                  className="inline-flex items-center gap-2 rounded-xl border border-[#e5e7eb] bg-white px-6 py-3.5 text-sm font-semibold text-[#111827] hover:border-[#bae6fd] hover:bg-[#f9fafb] transition-all"
+                  className="inline-flex items-center gap-2 rounded-xl border border-[#E2E8F0] bg-[#FFFFFF] px-6 py-3.5 text-sm font-semibold text-[#0F172A] hover:border-[#CFE9FC] hover:bg-[#F8FAFC] transition-all"
                 >
-                  <Timer className="h-4 w-4 text-[#25a6eb]" />
+                  <Timer className="h-4 w-4 text-[#1FC2A8]" />
                   Take a Mock Test
                 </Link>
               </div>
 
-              <div className="flex flex-wrap items-center gap-6 pt-3 text-xs font-medium text-[#6b7280]">
+              <div className="flex flex-wrap items-center gap-6 pt-3 text-xs font-medium text-[#64748B]">
                 <span className="inline-flex items-center gap-1.5">
-                  <CheckCircle2 className="h-4 w-4 text-[#25a6eb]" />
+                  <CheckCircle2 className="h-4 w-4 text-[#1FC2A8]" />
                   Negative-marking simulation
                 </span>
                 <span className="inline-flex items-center gap-1.5">
-                  <CheckCircle2 className="h-4 w-4 text-[#25a6eb]" />
+                  <CheckCircle2 className="h-4 w-4 text-[#1FC2A8]" />
                   Instant step-by-step explanations
                 </span>
                 <span className="inline-flex items-center gap-1.5">
-                  <CheckCircle2 className="h-4 w-4 text-[#25a6eb]" />
+                  <CheckCircle2 className="h-4 w-4 text-[#1FC2A8]" />
                   100% Free for students
                 </span>
               </div>
@@ -89,22 +89,22 @@ export default async function HomePage() {
       </section>
 
       {/* Entrance Exam Categories */}
-      <section className="mx-auto w-full max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
+      <section className="mx-auto w-[90%] max-w-[1440px] py-16">
         <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
           <div>
-            <span className="text-xs font-semibold uppercase tracking-wider text-[#25a6eb]">
+            <span className="text-xs font-semibold uppercase tracking-wider text-[#2B95F6]">
               5 Dedicated Tracks
             </span>
-            <h2 className="mt-1 font-display text-2xl font-bold text-[#111827] sm:text-3xl">
+            <h2 className="mt-1 font-display text-2xl font-bold text-[#0F172A] sm:text-3xl">
               Pick your entrance exam
             </h2>
-            <p className="mt-1.5 text-sm text-[#6b7280]">
+            <p className="mt-1.5 text-sm text-[#475569]">
               Structured subjects, weightage breakdown, and curated mock sets for every stream.
             </p>
           </div>
           <Link
             href="/exams"
-            className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#25a6eb] hover:text-[#1e8bc4] transition"
+            className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#2B95F6] hover:text-[#1D72E8] transition"
           >
             View all exams
             <ArrowRight className="h-4 w-4" />
@@ -119,23 +119,23 @@ export default async function HomePage() {
       </section>
 
       {/* Mock Tests & Study Resources */}
-      <section className="border-y border-[#e5e7eb] bg-white">
-        <div className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
+      <section className="border-y border-[#E2E8F0] bg-[#F8FAFC]">
+        <div className="mx-auto w-[90%] max-w-[1440px] py-16">
           <div className="grid grid-cols-1 gap-12 lg:grid-cols-2">
             {/* Mock Tests */}
             <div>
               <div className="flex items-center justify-between">
                 <div>
-                  <span className="text-xs font-semibold uppercase tracking-wider text-[#25a6eb]">
+                  <span className="text-xs font-semibold uppercase tracking-wider text-[#2B95F6]">
                     Timed Simulation
                   </span>
-                  <h2 className="mt-1 font-display text-2xl font-bold text-[#111827]">
+                  <h2 className="mt-1 font-display text-2xl font-bold text-[#0F172A]">
                     Featured Mock Tests
                   </h2>
                 </div>
                 <Link
                   href="/mock-tests"
-                  className="text-sm font-semibold text-[#25a6eb] hover:text-[#1e8bc4]"
+                  className="text-sm font-semibold text-[#2B95F6] hover:text-[#1D72E8]"
                 >
                   All mocks →
                 </Link>
@@ -146,9 +146,9 @@ export default async function HomePage() {
                   <Link
                     key={mt.id}
                     href={`/mock-tests/${mt.id}`}
-                    className="group flex items-center justify-between gap-4 rounded-2xl border border-[#e5e7eb] bg-[#f9fafb] p-5 transition-all hover:border-[#bae6fd] hover:bg-white hover:shadow-sm"
+                    className="group flex items-center justify-between gap-4 rounded-2xl border border-[#E2E8F0] bg-[#FFFFFF] p-5 transition-all hover:border-[#2B95F6]/50 hover:shadow-sm"
                   >
-                    <div className="space-y-1">
+                    <div className="space-y-1.5">
                       <div className="flex items-center gap-2">
                         <span
                           className={`rounded-lg px-2.5 py-0.5 text-xs font-bold ${getExamBadgeClass(
@@ -165,10 +165,10 @@ export default async function HomePage() {
                           {formatDifficultyLabel(mt.difficulty)}
                         </span>
                       </div>
-                      <h3 className="font-display text-base font-semibold text-[#111827] group-hover:text-[#25a6eb] transition-colors">
+                      <h3 className="font-display text-base font-semibold text-[#0F172A] group-hover:text-[#2B95F6] transition-colors">
                         {mt.title}
                       </h3>
-                      <div className="flex items-center gap-4 text-xs text-[#6b7280]">
+                      <div className="flex items-center gap-4 text-xs text-[#64748B] tabular-nums">
                         <span className="inline-flex items-center gap-1">
                           <Clock className="h-3.5 w-3.5" />
                           {mt.durationMinutes} mins
@@ -179,7 +179,7 @@ export default async function HomePage() {
                         </span>
                       </div>
                     </div>
-                    <span className="rounded-xl bg-white px-3.5 py-2 text-xs font-semibold text-[#25a6eb] border border-[#e5e7eb] group-hover:bg-[#25a6eb] group-hover:text-white group-hover:border-[#25a6eb] transition">
+                    <span className="rounded-xl bg-[#F8FAFC] px-4 py-2 text-xs font-semibold text-[#2B95F6] border border-[#E2E8F0] group-hover:bg-[#2B95F6] group-hover:text-white group-hover:border-[#2B95F6] transition">
                       Start
                     </span>
                   </Link>
@@ -191,16 +191,16 @@ export default async function HomePage() {
             <div>
               <div className="flex items-center justify-between">
                 <div>
-                  <span className="text-xs font-semibold uppercase tracking-wider text-[#25a6eb]">
+                  <span className="text-xs font-semibold uppercase tracking-wider text-[#157F71]">
                     High-Yield Notes
                   </span>
-                  <h2 className="mt-1 font-display text-2xl font-bold text-[#111827]">
+                  <h2 className="mt-1 font-display text-2xl font-bold text-[#0F172A]">
                     Study Resources
                   </h2>
                 </div>
                 <Link
                   href="/resources"
-                  className="text-sm font-semibold text-[#25a6eb] hover:text-[#1e8bc4]"
+                  className="text-sm font-semibold text-[#2B95F6] hover:text-[#1D72E8]"
                 >
                   Browse all →
                 </Link>
@@ -211,7 +211,7 @@ export default async function HomePage() {
                   <Link
                     key={res.id}
                     href={`/resources?exam=${res.exam.slug}`}
-                    className="group flex items-start justify-between gap-4 rounded-2xl border border-[#e5e7eb] bg-[#f9fafb] p-5 transition-all hover:border-[#bae6fd] hover:bg-white hover:shadow-sm"
+                    className="group flex items-start justify-between gap-4 rounded-2xl border border-[#E2E8F0] bg-[#FFFFFF] p-5 transition-all hover:border-[#2B95F6]/50 hover:shadow-sm"
                   >
                     <div className="space-y-1.5">
                       <div className="flex items-center gap-2">
@@ -222,19 +222,19 @@ export default async function HomePage() {
                         >
                           {res.exam.name}
                         </span>
-                        <span className="rounded-lg bg-[#e5e7eb]/70 px-2 py-0.5 text-[11px] font-medium text-[#4b5563]">
+                        <span className="rounded-lg bg-[#F8FAFC] border border-[#E2E8F0] px-2 py-0.5 text-[11px] font-medium text-[#475569]">
                           {res.type.replace("_", " ")}
                         </span>
                       </div>
-                      <h3 className="font-display text-base font-semibold text-[#111827] group-hover:text-[#25a6eb] transition-colors">
+                      <h3 className="font-display text-base font-semibold text-[#0F172A] group-hover:text-[#2B95F6] transition-colors">
                         {res.title}
                       </h3>
-                      <p className="text-xs text-[#6b7280] line-clamp-1">
+                      <p className="text-xs text-[#475569] line-clamp-1">
                         {res.summary}
                       </p>
                     </div>
-                    <div className="flex shrink-0 items-center gap-1 text-xs font-medium text-[#6b7280]">
-                      <BookOpen className="h-4 w-4 text-[#25a6eb]" />
+                    <div className="flex shrink-0 items-center gap-1 text-xs font-medium text-[#64748B] tabular-nums">
+                      <BookOpen className="h-4 w-4 text-[#1FC2A8]" />
                       {res.readMinutes}m
                     </div>
                   </Link>
@@ -246,8 +246,8 @@ export default async function HomePage() {
       </section>
 
       {/* Performance Tracking Banner */}
-      <section className="mx-auto w-full max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
-        <div className="rounded-3xl bg-gradient-to-r from-[#25a6eb] to-[#1e8bc4] p-8 sm:p-12 text-white shadow-[0_20px_40px_-15px_rgba(37,166,235,0.4)]">
+      <section className="mx-auto w-[90%] max-w-[1440px] py-16">
+        <div className="rounded-3xl bg-gradient-to-r from-[#2B95F6] to-[#1D72E8] p-8 sm:p-12 text-white shadow-[0_20px_40px_-15px_rgba(43,149,246,0.35)]">
           <div className="flex flex-col items-start justify-between gap-8 lg:flex-row lg:items-center">
             <div className="max-w-2xl space-y-3">
               <div className="inline-flex items-center gap-2 rounded-full bg-white/15 px-3 py-1 text-xs font-semibold">
@@ -265,7 +265,7 @@ export default async function HomePage() {
             <div className="flex flex-wrap gap-3">
               <Link
                 href="/performance"
-                className="rounded-xl bg-white px-6 py-3.5 text-sm font-semibold text-[#1e8bc4] shadow-sm hover:bg-[#f9fafb] transition"
+                className="rounded-xl bg-[#FFFFFF] px-6 py-3.5 text-sm font-semibold text-[#1D72E8] shadow-sm hover:bg-[#F8FAFC] transition"
               >
                 Open Performance Tracker
               </Link>

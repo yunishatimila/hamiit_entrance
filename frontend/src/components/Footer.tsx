@@ -11,21 +11,21 @@ export function Footer() {
   }
 
   return (
-    <footer className="border-t border-[#e5e7eb] bg-white">
-      <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
+    <footer className="border-t border-[#E2E8F0] bg-[#FFFFFF]">
+      <div className="mx-auto w-[90%] max-w-[1440px] py-12">
         <div className="grid grid-cols-1 gap-8 md:grid-cols-4">
           <div className="md:col-span-2">
             <div className="flex items-center gap-2.5">
-              <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-[#25a6eb] text-white">
+              <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-[#2B95F6] text-white">
                 <GraduationCap className="h-5 w-5" />
               </div>
               <div>
-                <span className="font-display text-lg font-bold text-[#111827]">
-                  Hami<span className="text-[#25a6eb]">IT</span> Entrance
+                <span className="font-display text-lg font-bold text-[#0F172A]">
+                  Hami<span className="text-[#2B95F6]">IT</span> Entrance
                 </span>
               </div>
             </div>
-            <p className="mt-3 max-w-md text-sm leading-relaxed text-[#6b7280]">
+            <p className="mt-3 max-w-md text-sm leading-relaxed text-[#475569]">
               A calm, distraction-free entrance preparation companion for Nepal&apos;s
               aspiring medical, engineering, IT, management, and nursing students.
             </p>

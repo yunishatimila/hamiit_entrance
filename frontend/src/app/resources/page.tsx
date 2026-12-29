@@ -49,7 +49,7 @@ function ResourcesContent() {
   }, [exam, resourceType, query]);
 
   return (
-    <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
+    <div className="mx-auto w-[90%] max-w-[1440px] py-12 ">
       <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
         <div>
           <div className="inline-flex items-center gap-1.5 rounded-full bg-[#d3edfb]/70 px-3 py-1 text-xs font-semibold text-[#1e8bc4]">

@@ -143,21 +143,21 @@ export function Navbar() {
     PROGRAMS.find((p) => p.slug === activeProgramSlug) ?? PROGRAMS[0];
 
   return (
-    <header className="sticky top-0 z-50 border-b border-[#e5e7eb] bg-white/95 backdrop-blur-md">
-      <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
+    <header className="sticky top-0 z-50 border-b border-[#E2E8F0] bg-[#FFFFFF]/95 backdrop-blur-md">
+      <div className="mx-auto flex h-16 w-[90%] max-w-[1440px] items-center justify-between">
         {/* Brand */}
         <Link
           href="/"
           className="flex items-center gap-2.5 group focus:outline-none"
         >
-          <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-[#25a6eb] text-white shadow-sm transition-transform duration-200 group-hover:scale-105 group-hover:bg-[#1e8bc4]">
+          <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-[#2B95F6] text-white shadow-sm transition-transform duration-200 group-hover:scale-105 group-hover:bg-[#1D72E8]">
             <GraduationCap className="h-5 w-5" />
           </div>
           <div className="flex flex-col leading-none">
-            <span className="font-display text-lg font-bold tracking-tight text-[#111827]">
-              Hami<span className="text-[#25a6eb]">IT</span>
+            <span className="font-display text-lg font-bold tracking-tight text-[#0F172A]">
+              Hami<span className="text-[#2B95F6]">IT</span>
             </span>
-            <span className="text-[10px] font-semibold uppercase tracking-wider text-[#6b7280]">
+            <span className="text-[10px] font-semibold uppercase tracking-wider text-[#64748B]">
               Entrance Prep
             </span>
           </div>
@@ -338,7 +338,7 @@ export function Navbar() {
               </Link>
               <Link
                 href="/exams"
-                className="rounded-xl bg-[#25a6eb] px-4 py-2 text-sm font-semibold text-white shadow-sm hover:bg-[#1e8bc4] active:scale-[0.98] transition-all"
+                className="rounded-xl bg-[#2B95F6] px-4 py-2 text-sm font-semibold text-white shadow-sm hover:bg-[#1D72E8] active:scale-[0.98] transition-all"
               >
                 Get Started
               </Link>

@@ -26,13 +26,13 @@ export function HeroSampleQuiz() {
 
   return (
     <div className="relative">
-      {/* Soft ambient glow behind the interactive card */}
+      {/* Soft Ice Blue ambient glow behind the interactive card */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -inset-3 rounded-[2rem] bg-gradient-to-tr from-[#bae6fd]/45 via-[#d3edfb]/30 to-transparent blur-2xl"
+        className="pointer-events-none absolute -inset-3 rounded-[2rem] bg-gradient-to-tr from-[#CFE9FC]/70 via-[#E8F8F5]/50 to-transparent blur-2xl"
       />
 
-      <div className="relative rounded-3xl border border-[#bae6fd]/80 bg-white p-6 shadow-[0_24px_60px_-15px_rgba(37,166,235,0.22)]">
+      <div className="relative rounded-3xl border border-[#CFE9FC] bg-[#FFFFFF] p-6 sm:p-7 shadow-[0_24px_60px_-15px_rgba(43,149,246,0.2)]">
         <div className="flex items-center justify-between gap-2">
           <div className="flex items-center gap-2">
             <span
@@ -40,7 +40,7 @@ export function HeroSampleQuiz() {
                 SAMPLE_QUESTION.examSlug,
               )}`}
             >
-              <Sparkles className="h-3.5 w-3.5" />
+              <Sparkles className="h-3.5 w-3.5 text-[#1FC2A8]" />
               {SAMPLE_QUESTION.exam}
             </span>
             <span
@@ -51,12 +51,12 @@ export function HeroSampleQuiz() {
               {formatDifficultyLabel(SAMPLE_QUESTION.difficulty)}
             </span>
           </div>
-          <span className="text-xs font-medium text-[#6b7280]">
+          <span className="text-xs font-medium text-[#64748B]">
             Try a live question
           </span>
         </div>
 
-        <p className="mt-4 font-display text-base font-semibold leading-relaxed text-[#111827]">
+        <p className="mt-4 font-display text-base font-semibold leading-relaxed text-[#0F172A]">
           <MathText text={SAMPLE_QUESTION.prompt} />
         </p>
 
@@ -66,15 +66,15 @@ export function HeroSampleQuiz() {
             const isCorrect = idx === SAMPLE_QUESTION.correctIndex;
 
             let style =
-              "border-[#e5e7eb] bg-[#f9fafb] text-[#374151] hover:border-[#bae6fd] hover:bg-[#f0f9ff]";
+              "border-[#E2E8F0] bg-[#F8FAFC] text-[#475569] hover:border-[#2B95F6]/50 hover:bg-[#CFE9FC]/25";
             if (answered) {
               if (isCorrect) {
                 style =
-                  "border-[#10b981] bg-[#d1fae5]/55 text-[#065f46] font-semibold";
+                  "border-[#1FC2A8] bg-[#E8F8F5] text-[#157F71] font-semibold";
               } else if (isSelected) {
                 style = "border-[#ef4444] bg-[#fee2e2]/55 text-[#991b1b]";
               } else {
-                style = "border-[#f3f4f6] bg-[#f9fafb] text-[#9ca3af]";
+                style = "border-[#E2E8F0] bg-[#F8FAFC] text-[#64748B]";
               }
             }
 
@@ -85,13 +85,13 @@ export function HeroSampleQuiz() {
                 className={`w-full flex items-center justify-between rounded-xl border px-4 py-3 text-left text-sm transition-all duration-150 ${style}`}
               >
                 <span className="flex items-center gap-3">
-                  <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-lg bg-white text-xs font-bold text-[#6b7280] border border-[#e5e7eb]/70">
+                  <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-lg bg-[#FFFFFF] text-xs font-bold text-[#64748B] border border-[#E2E8F0]">
                     {String.fromCharCode(65 + idx)}
                   </span>
                   <MathText text={opt} />
                 </span>
                 {answered && isCorrect && (
-                  <CheckCircle2 className="h-4 w-4 text-[#10b981] shrink-0" />
+                  <CheckCircle2 className="h-4 w-4 text-[#1FC2A8] shrink-0" />
                 )}
                 {answered && isSelected && !isCorrect && (
                   <XCircle className="h-4 w-4 text-[#ef4444] shrink-0" />
@@ -102,12 +102,12 @@ export function HeroSampleQuiz() {
         </div>
 
         {answered ? (
-          <div className="mt-4 rounded-xl border border-[#e5e7eb] bg-[#f9fafb] p-3.5 text-xs leading-relaxed text-[#374151]">
-            <span className="font-semibold text-[#111827]">Explanation: </span>
+          <div className="mt-4 rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-3.5 text-xs leading-relaxed text-[#475569]">
+            <span className="font-semibold text-[#0F172A]">Explanation: </span>
             <MathText text={SAMPLE_QUESTION.explanation} />
           </div>
         ) : (
-          <p className="mt-4 text-center text-xs text-[#9ca3af]">
+          <p className="mt-4 text-center text-xs text-[#64748B]">
             Tap an option above to see instant feedback
           </p>
         )}

@@ -34,7 +34,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className={`${inter.variable} ${poppins.variable} h-full`}>
-      <body className="min-h-full flex flex-col bg-[#f9fafb] text-[#111827]">
+      <body className="min-h-full flex flex-col bg-[#FFFFFF] text-[#0F172A]">
         <AuthProvider>
           <Suspense fallback={null}>
             <TopProgressBar />

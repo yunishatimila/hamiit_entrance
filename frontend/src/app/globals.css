@@ -1,34 +1,34 @@
 @import "tailwindcss";
 
 :root {
-  --color-primary: #25a6eb;
-  --color-primary-hover: #1e8bc4;
-  --color-primary-dark: #1e8bc4;
-  --color-primary-light: #bae6fd;
-  --color-primary-50: #d3edfb;
-  --color-primary-border: #bae6fd;
+  --color-primary: #2B95F6;
+  --color-primary-hover: #1D72E8;
+  --color-primary-dark: #1D72E8;
+  --color-primary-light: #CFE9FC;
+  --color-primary-50: #CFE9FC;
+  --color-primary-border: #CFE9FC;
 
-  --color-secondary: #6b7280;
-  --color-secondary-hover: #4b5563;
+  --color-secondary: #475569;
+  --color-secondary-hover: #1E293B;
 
-  --color-page-bg: #f9fafb;
-  --color-surface: #ffffff;
-  --color-surface-elevated: #ffffff;
-  --color-surface-alt: #f3f4f6;
+  --color-page-bg: #FFFFFF;
+  --color-surface: #FFFFFF;
+  --color-surface-elevated: #FFFFFF;
+  --color-surface-alt: #F8FAFC;
 
-  --color-text: #111827;
-  --color-text-muted: #6b7280;
-  --color-text-subtle: #9ca3af;
+  --color-text: #0F172A;
+  --color-text-muted: #64748B;
+  --color-text-subtle: #64748B;
 
-  --color-border: #e5e7eb;
-  --color-border-light: #f3f4f6;
+  --color-border: #E2E8F0;
+  --color-border-light: #F8FAFC;
 
-  --color-accent: #10b981;
-  --color-accent-bg: #d1fae5;
-  --color-accent-text: #065f46;
-  --color-accent-dark: #059669;
+  --color-accent: #1FC2A8;
+  --color-accent-bg: #E8F8F5;
+  --color-accent-text: #157F71;
+  --color-accent-dark: #157F71;
 
-  --color-success: #10b981;
+  --color-success: #1FC2A8;
   --color-warning: #f59e0b;
   --color-error: #ef4444;
 

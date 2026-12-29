@@ -1,30 +1,21 @@
 export type ExamSlug = "ioe" | "cee" | "iost" | "cmat" | "nursing";
 
-const EXAM_BADGE_CLASSES: Record<string, string> = {
-  ioe: "bg-[#f0f9ff] text-[#1e8bc4] border border-[#bae6fd]",
-  cee: "bg-[#f0f9ff] text-[#1e8bc4] border border-[#bae6fd]",
-  iost: "bg-[#f0f9ff] text-[#1e8bc4] border border-[#bae6fd]",
-  cmat: "bg-[#f0f9ff] text-[#1e8bc4] border border-[#bae6fd]",
-  nursing: "bg-[#f0f9ff] text-[#1e8bc4] border border-[#bae6fd]",
-};
-
-export function getExamBadgeClass(slug?: string | null): string {
-  const key = (slug ?? "").toLowerCase();
-  return EXAM_BADGE_CLASSES[key] ?? "bg-[#f0f9ff] text-[#1e8bc4] border border-[#bae6fd]";
+export function getExamBadgeClass(_slug?: string | null): string {
+  return "bg-[#E8F8F5] text-[#157F71] border border-[#1FC2A8]/25";
 }
 
 export function getExamBarColor(_slug?: string | null): string {
-  return "#25a6eb";
+  return "#2B95F6";
 }
 
 export function getDifficultyBadgeClass(difficulty?: string | null): string {
   switch ((difficulty ?? "").toUpperCase()) {
     case "HARD":
-      return "bg-[#e5e7eb]/80 text-[#111827] border border-[#d1d5db]";
+      return "bg-[#F8FAFC] text-[#0F172A] border border-[#CBD5E1]";
     case "EASY":
     case "MEDIUM":
     default:
-      return "bg-[#f3f4f6] text-[#4b5563] border border-[#e5e7eb]";
+      return "bg-[#F8FAFC] text-[#475569] border border-[#E2E8F0]";
   }
 }
 
