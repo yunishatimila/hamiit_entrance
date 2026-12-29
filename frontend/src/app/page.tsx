@@ -8,8 +8,6 @@ import {
   Sparkles,
   Target,
   Timer,
-  Trees,
-  Layers,
 } from "lucide-react";
 import { getExams, getMockTests, getResources } from "@/lib/api";
 import { ExamCard } from "@/components/ExamCard";
@@ -117,93 +115,6 @@ export default async function HomePage() {
           {exams.map((exam) => (
             <ExamCard key={exam.id} exam={exam} />
           ))}
-
-          {/* 6th Balanced Card */}
-          <Link
-            href="/mock-tests"
-            className="group relative flex flex-col justify-between rounded-2xl border border-dashed border-[#bae6fd] bg-[#f8fbff] p-6 text-left transition-all duration-200 hover:-translate-y-1 hover:border-[#25a6eb] hover:bg-white hover:shadow-[0_12px_28px_-8px_rgba(37,166,235,0.14)]"
-          >
-            <div>
-              <div className="flex items-center justify-between gap-3">
-                <span className="inline-flex items-center gap-1.5 rounded-xl border border-[#bae6fd] bg-white px-3 py-1 text-xs font-bold text-[#1e8bc4]">
-                  <Timer className="h-3.5 w-3.5 text-[#25a6eb]" />
-                  All Tracks
-                </span>
-                <span className="rounded-full bg-[#e5e7eb]/70 px-2.5 py-1 text-xs font-medium text-[#4b5563]">
-                  Mixed Mode
-                </span>
-              </div>
-
-              <h3 className="mt-4 font-display text-lg font-semibold text-[#111827] group-hover:text-[#25a6eb] transition-colors">
-                Compare Exams &amp; Custom Mocks
-              </h3>
-              <p className="mt-1.5 text-sm leading-relaxed text-[#6b7280]">
-                Not sure where to start? Browse full-length timed mock tests across all 5 entrance tracks.
-              </p>
-            </div>
-
-            <div className="mt-6 pt-4 border-t border-[#e5e7eb]/70 flex items-center justify-between text-xs text-[#6b7280]">
-              <span>Timed simulation &amp; instant analytics</span>
-              <span className="inline-flex items-center gap-1 font-semibold text-[#25a6eb] group-hover:translate-x-0.5 transition-transform">
-                Browse Mocks
-                <ArrowRight className="h-3.5 w-3.5" />
-              </span>
-            </div>
-          </Link>
-        </div>
-
-        {/* Modular Study Tools Strip */}
-        <div className="mt-10 grid grid-cols-1 gap-4 sm:grid-cols-3">
-          <Link
-            href="/focus"
-            className="group flex items-center gap-4 rounded-2xl border border-[#e5e7eb] bg-white p-5 transition hover:-translate-y-0.5 hover:border-[#bae6fd] hover:shadow-sm"
-          >
-            <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[#d3edfb]/70 text-[#25a6eb]">
-              <Trees className="h-5 w-5" />
-            </div>
-            <div>
-              <div className="font-display text-sm font-bold text-[#111827] group-hover:text-[#25a6eb] transition-colors">
-                Forest Focus Timer
-              </div>
-              <p className="text-xs text-[#6b7280]">
-                Grow a tree while studying distraction-free
-              </p>
-            </div>
-          </Link>
-
-          <Link
-            href="/resources"
-            className="group flex items-center gap-4 rounded-2xl border border-[#e5e7eb] bg-white p-5 transition hover:-translate-y-0.5 hover:border-[#bae6fd] hover:shadow-sm"
-          >
-            <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[#d3edfb] text-[#25a6eb]">
-              <Layers className="h-5 w-5" />
-            </div>
-            <div>
-              <div className="font-display text-sm font-bold text-[#111827] group-hover:text-[#25a6eb] transition-colors">
-                3D Flashcards &amp; Notes
-              </div>
-              <p className="text-xs text-[#6b7280]">
-                Flip formulas &amp; high-yield entrance concepts
-              </p>
-            </div>
-          </Link>
-
-          <Link
-            href="/performance"
-            className="group flex items-center gap-4 rounded-2xl border border-[#e5e7eb] bg-white p-5 transition hover:-translate-y-0.5 hover:border-[#bae6fd] hover:shadow-sm"
-          >
-            <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[#d3edfb]/70 text-[#25a6eb]">
-              <BarChart3 className="h-5 w-5" />
-            </div>
-            <div>
-              <div className="font-display text-sm font-bold text-[#111827] group-hover:text-[#25a6eb] transition-colors">
-                Streaks, XP &amp; Analytics
-              </div>
-              <p className="text-xs text-[#6b7280]">
-                Track accuracy, daily streaks &amp; level progress
-              </p>
-            </div>
-          </Link>
         </div>
       </section>
 
